@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ThreadCo - The Catalogue</title>
+    <style>
+      table,
+      tr,
+      th,
+      td, thead{
+        border: 2px solid black;
+        border-collapse: collapse;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>ThreadCO</h1>
+      Oversized Drop Tee Vol.3
+      <i><p>Wear the Code. Live the Street.</p></i>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="#">Product Detail</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Cart (0)</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section>
+      <h2>The Catalogue</h2>
+      <p>
+        Fresh drop, every Friday.
+        <strong>Limited stock. No restocks.</strong> Ever.
+      </p>
+      <p>Showing 8 products</p>
+    </section>
+    <section>
+      <h3>Filter By</h3>
+      <h4>Category</h4>
+      <ul>
+        <li>
+          <input type="checkbox" id="T-Shirts" /><label for="T-Shirts"
+            >T-Shirts</label
+          >
+        </li>
+        <li>
+          <input type="checkbox" id="Hoodies" /><label for="Hoodies"
+            >Hoodies</label
+          >
+        </li>
+        <li>
+          <input type="checkbox" id="Cargo Pants" /><label for="Cargo Pants"
+            >Cargo Pants</label
+          >
+        </li>
+        <li>
+          <input type="checkbox" id="Caps" /><label for="Caps">Caps</label>
+        </li>
+        <li>
+          <input type="checkbox" id="Accessories" /><label for="Accessories"
+            >Accessories</label
+          >
+        </li>
+      </ul>
+      <h4>Price Range (₹)</h4>
+      <label for="Min">Min: </label>
+      <input type="number" id="min" min="0" /> <br />
+      <label for="max">Max: </label>
+      <input type="number" id="max" max="10" placeholder="5000" />
+
+      <h4>Sort By</h4>
+      <select name="" id="select">
+        <option value="select">Most Popular</option>
+        <option value="select">Price: Low to High</option>
+        <option value="select">Price: High to Low</option>
+        <option value="select">newest First</option></select
+      ><br /><br />
+      <button>Apply Filters</button>
+      <button>Clear All</button>
+    </section>
+    <section>
+      <h2>All Products</h2>
+      <article>
+        <figure>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz17k27FtTRGqvK9yzGPyANKRXAItfzewixz8xY1piyA&s"
+            alt="Oversized Drop Tee Vol.3"
+          />
+          <figcaption>Oversized Drop Tee Vol.3</figcaption>
+        </figure>
+        <h3>Oversized Drop Tee Vol.3</h3>
+        <p>Category: T-Shirts</p>
+        <p><strong>₹ 799</strong> <s>₹ 1199 </s><mark> 33% OFF</mark></p>
+        <h4>In Stock</h4>
+        <a href="#">View Details</a>
+        <button>Add to Cart</button>
+      </article>
+      <article>
+        <figure>
+          <img
+            src="data:image/webp;base64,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"
+            alt="Oversized Drop Tee Vol.3"
+          />
+          <figcaption>Street Hoodie - Olive</figcaption>
+        </figure>
+        <h3>Street Hoodie - Olive</h3>
+        <p>Category: Hoodies</p>
+        <p><strong>₹ 1499</strong> <s>₹ 1999 </s><mark> 25% OFF</mark></p>
+        <h4>In Stock</h4>
+        <a href="#">View Details</a>
+        <button>Add to Cart</button>
+      </article>
+      <article>
+        <figure>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJJ-jpMI7qsLs3L8EkKqVDDnDovgM3FlLcnRbLnmfsfw&s"
+            alt="Oversized Drop Tee Vol.3"
+          />
+          <figcaption>Utility Cargo - Beige</figcaption>
+        </figure>
+        <h3>Utility Cargo - Beige</h3>
+        <p>Category: Cargo - Pants</p>
+        <p><strong>₹ 1799</strong> <s>₹ 2499 </s><mark> 28% OFF</mark></p>
+        <h4>In Stock</h4>
+        <a href="#">View Details</a>
+        <button>Add to Cart</button>
+      </article>
+      <article>
+        <figure>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLGvKlDTLrMSXRzdK2M4qPPpQyduVBnkusBlJHsjm4dA&s=10"
+            alt="Oversized Drop Tee Vol.3"
+          />
+          <figcaption>TC 6-Panel Cap - Black</figcaption>
+        </figure>
+        <h3>TC 6-Panel Cap - Black</h3>
+        <p>Category: Caps</p>
+        <p><strong>₹ 499</strong> <s>₹ 699 </s><mark> 28% OFF</mark></p>
+        <h4>In Stock</h4>
+        <a href="#">View Details</a>
+        <button>Add to Cart</button>
+      </article>
+      <article>
+        <figure>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxQTil96m291cAOdY7p3mOfDmErYZMu_Iu0uSjFmAs_w&s"
+            alt="Oversized Drop Tee Vol.3"
+          />
+          <figcaption>Monogram Tote Bag - Cream</figcaption>
+        </figure>
+        <h3>Monogram Tote Bag - Cream</h3>
+        <p>Category: Accessories</p>
+        <p><strong>₹ 349</strong> <s>₹ 499 </s><mark> 30% OFF</mark></p>
+        <h4>In Stock</h4>
+        <a href="#">View Details</a>
+        <button>Add to Cart</button>
+      </article>
+      <article>
+        <figure>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs6ILMnFm_53NAQZ50YHTmGYPd4Kmw0l0F0bIPy_t6MA&s=10"
+            alt="Oversized Drop Tee Vol.3"
+          />
+          <figcaption>Acid Wash Tee - White</figcaption>
+        </figure>
+        <h3>Acid Wash Tee - White</h3>
+        <p>Category: T-Shirts</p>
+        <p><strong>₹ 899</strong> <s>₹ 1299 </s><mark> 30% OFF</mark></p>
+        <s>Out of Stock</s><br />
+        <a href="#">View Details</a>
+        <button disabled>Sold Out</button>
+      </article>
+      <article>
+        <figure>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7GweMt4Lx53huPR5FP0Ym_UPoIDLgV53ng10d7HK68g&s=10"
+            alt="Oversized Drop Tee Vol.3"
+          />
+          <figcaption>Zip-Up Hoodie - Charcoal</figcaption>
+        </figure>
+        <h3>Zip-Up Hoodie - Charcoal</h3>
+        <p>Category: Hoodies</p>
+        <p><strong>₹ 1699</strong> <s>₹ 2199 </s><mark> 22% OFF</mark></p>
+        <h4>In Stock</h4>
+        <a href="#">View Details</a>
+        <button>Add to Cart</button>
+      </article>
+      <article>
+        <figure>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR68QnubjLQi4-FwgiYaiGhsWaODCz4CROHKIB7QN-Qwg&s=10"
+            alt="Oversized Drop Tee Vol.3"
+          />
+          <figcaption>Street Cargo - Olive</figcaption>
+        </figure>
+        <h3>Street Cargo - Olive</h3>
+        <p>Category: Cargo Pants</p>
+        <p><strong>₹ 1999</strong> <s>₹ 2699 </s><mark> 25% OFF</mark></p>
+        <h4>In Stock</h4>
+        <a href="#">View Details</a>
+        <button>Add to Cart</button>
+      </article>
+    </section>
+    <section>
+      <h2>Compare Our Bestsellers</h2>
+      <p>Not sure which to pick? Here is a side by side breakdown.</p>
+      <table>
+        <thead>
+          <tr>
+            <th colspan="4">Product Comparison - Top 3 Picks</th>
+          </tr>
+          <tr>
+            <th>Feature</th>
+            <th>Drop Tee Vol.3</th>
+            <th>Street Hoodie</th>
+            <th>Utility Cargo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Using rowspan to group price and material rows -->
+          <tr>
+            <th rowspan="2">Pricing</th>
+            <td>₹ 799</td>
+            <td>₹ 1499</td>
+            <td>₹ 1799</td>
+          </tr>
+          <tr>
+            <td><s>₹ 1199</s></td>
+            <td><s>₹ 1999</s></td>
+            <td><s>₹ 2499</s></td>
+          </tr>
+          <tr>
+            <th>Material</th>
+            <td>100% Cotton</td>
+            <td>80% Cotton, 20% Polyester</td>
+            <td>100% Cotton Twill</td>
+          </tr>
+          <tr>
+            <th>Available Sizes</th>
+            <td>S, M, L, XL, XXL</td>
+            <td>S, M, L, XL</td>
+            <td>28, 30, 32, 34, 36</td>
+          </tr>
+          <tr>
+            <th>Rating</th>
+            <td>★★★★★ 4.9</td>
+            <td>★★★★☆ 4.7</td>
+            <td>★★★★☆ 4.6</td>
+          </tr>
+          <tr>
+            <th>Free Delivery</th>
+            <td>Yes (above ₹ 499)</td>
+            <td>Yes (above ₹ 499)</td>
+            <td>Yes (above ₹ 499)</td>
+          </tr>
+          <tr>
+            <th>Best For</th>
+            <td>Everyday wear</td>
+            <td>Winter &amp; layering</td>
+            <td>Street &amp; utility style</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <footer>
+      <p>© 2025 ThreadCo. All rights reserved.</p>
+      <em>Wear the Code. Live the Street.</em>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+      <a href="#">Instagram</a> | <a href="#">Twitter</a> |
+      <a href="#">YouTube</a>
+    </footer>
+  </body>
+</html>
